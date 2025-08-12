@@ -4,6 +4,8 @@
 
 Intrusion detection research on heterogeneous enterprise logs is slowed by: (1) fragmented raw archives, (2) inconsistent timestamp formats, (3) dispersed ground‑truth labels, (4) noisy high‑variance tokens (paths, hashes, addresses), and (5) lack of a single normalized, analysis‑ready table. This pipeline consolidates the AITv2.0 multi‑attack datasets into a reproducible, uniform, labeled corpus to accelerate feature engineering, baselining, and model benchmarking.
 
+![alt text](staticts_normal_anomalous.png)
+
 ## What This Notebook Provides
 
 - Automated download & extraction of selected datasets.
@@ -61,9 +63,9 @@ Reduces repetitive ETL boilerplate, enforces consistent temporal ordering, prese
 
 If you use the pipeline, cite original AITv2.0 dataset (Zenodo) plus this repository.
 
-## License
+<!-- ## License
 
-Add license statement here.
+Add license statement here. -->
 
 ## Disclaimer
 
